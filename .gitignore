@@ -1,4 +1,3 @@
 library_management/.env
-/env
-*.env
-.vscode
+config.bat
+node_modules
